@@ -23,5 +23,3 @@ Electronics & Communication Engineer specializing in PCB Design, Embedded System
 - High-Speed Hardware
 - System Integration
 - Defense Technologies
-
-- 
